@@ -1,0 +1,1 @@
+Welcome to the Installer Wiki. Please visit the [Getting Started] section if this is your first time here.
